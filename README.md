@@ -164,6 +164,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 | SEO Checker (Hostinger) | Multi-dimension SEO analysis |
 | Coupler.io MCP | 70+ data source connections including GA, Google Ads, HubSpot |
 | Nightwatch SEO Agent | SEO monitoring and analysis |
+| MrKeyword | Google Search Console + Bing rankings and queries, site audits, keyword research, briefs and reports (official MCP registry: `io.mrkeyword/seo`) |
 
 </details>
 
