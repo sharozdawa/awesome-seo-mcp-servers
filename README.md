@@ -152,6 +152,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 
 | Name | Description |
 |------|-------------|
+| [500Toolbox](https://www.500toolbox.com/api/mcp) | Hosted MCP server with 30 tools, including the SEO tools seo-meta, broken-links, redirect-chain and web-scrape, plus PDF, image, conversion and calculator tools |
 | SEO LinkMap | SERP correlation, PageRank calculations |
 | TransformSEO | Keyword research, competitor analysis, backlink monitoring |
 | Citedy SEO Agent | Content marketing automation |
