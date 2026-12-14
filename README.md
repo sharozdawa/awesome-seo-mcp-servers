@@ -83,6 +83,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 | [seo-inspector-mcp](https://github.com/mgsrevolver/seo-inspector-mcp) | 6 | :green_circle: Active | Scan HTML for SEO issues in Cursor/Claude |
 | [web-meta-scraper](https://github.com/cmg8431/web-meta-scraper) | 7 | :green_circle: Active | OG, JSON-LD, media extraction with SEO validation |
 | [bing-webmaster-mcp](https://github.com/isiahw1/mcp-server-bing-webmaster) | 11 | :green_circle: Active | Bing Webmaster Tools API |
+| [seo-mcp-server](https://github.com/seoonpage/seo-mcp-server) | 4 | :green_circle: Active | Hosted, free, no key: page and site audits for Google and AI search, AI crawler access, JSON-LD, hreflang, fixes as code, a PR or WordPress changes |
 
 ### :pencil: Content Optimization
 
