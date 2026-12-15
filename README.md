@@ -148,7 +148,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 ### :cloud: Commercial/Hosted MCP Servers (Not Open Source)
 
 <details>
-<summary>Click to expand — listed on PulseMCP but not open-source</summary>
+<summary>Click to expand — hosted services with public directory listings</summary>
 
 | Name | Description |
 |------|-------------|
@@ -164,6 +164,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 | SEO Checker (Hostinger) | Multi-dimension SEO analysis |
 | Coupler.io MCP | 70+ data source connections including GA, Google Ads, HubSpot |
 | Nightwatch SEO Agent | SEO monitoring and analysis |
+| [SeoByAgents](https://github.com/SeoByAgents/seobyagents) | Hosted MCP for Search Console, keywords, SERPs, backlinks, rank history and AI visibility; OAuth or API key. [Docs](https://seobyagents.com/docs) |
 
 </details>
 
