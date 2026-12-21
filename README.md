@@ -101,6 +101,7 @@ Agent Skills (SKILL.md) add SEO capabilities directly inside 30+ AI agents.
 |------|-------|--------|-------------|
 | [serpapi-mcp](https://github.com/serpapi/serpapi-mcp) | 122 | :green_circle: Active | **Official** SerpAPI — Google and other search engine SERP results |
 | [mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | 147 | :green_circle: Active | Serper API — Google search + web scraping |
+| [SerpMCP](https://github.com/AceDataCloud/SerpMCP) | 1 | :green_circle: Active | Open-source MCP client for Google web, image and news results with country and language filters via a metered API |
 
 ### :zap: PageSpeed & Core Web Vitals
 
